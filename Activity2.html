@@ -1,0 +1,41 @@
+<html>
+
+<head>
+    <title>Extend and super</title>
+</head>
+
+<body>
+    <h1>JS class inheritance</h1>
+    <p>Use the extend keyword to inherit all methods from parent class</p>
+    <p>Use super keyword to inherit constructor from parent class</p>
+    <script>
+        class car
+        {
+            constructor(brand)
+            {
+                this.carname = brand
+            }
+            present()
+            {
+                return "I have a " + this.carname
+            }
+        }
+
+        class model extends car
+        {
+            constructor(brand, mod)
+            {
+                super(brand);
+                this.model = mod;
+            }
+            show()
+            {
+                return this.present() + ", It is a " + this.model;
+            }
+        }
+        let myCar = new model("Ford", "Mustang")
+        document.write("<br>" + myCar.show())
+    </script>
+</body>
+
+</html>

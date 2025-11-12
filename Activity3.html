@@ -1,0 +1,37 @@
+<html>
+
+<head>
+    <title>Static methods</title>
+</head>
+
+<body>
+    <h1>Static methods in JS</h1>
+    <script>
+        class student
+        {
+            constructor(name)
+            {
+                this.studentname = name
+            }
+            static hello()
+            {
+                return "Hello!"
+            }
+            static welcome(x)
+            {
+                return "Welcome " + x.studentname
+            }
+
+            hi()
+            {
+                return "Hi!" + this.studentname
+            }
+        }
+        var myname = new student("Carol");
+        document.write(student.hello() + "<br>")
+        document.write(student.welcome(myname) + "<br>")
+        document.write(myname.hi())
+    </script>
+</body>
+
+</html>
