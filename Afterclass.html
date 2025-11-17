@@ -1,0 +1,46 @@
+<html>
+
+<head>
+    <title>Afterclass</title>
+</head>
+
+<body>
+    <script>
+        class teacher
+        {
+            constructor(name, subject)
+            {
+                this.name = name
+                this.subject = subject
+            }
+            present()
+            {
+                return "My name is " + this.name + " and i teach " + this.subject
+            }
+        }
+
+        class years extends teacher
+        {
+            constructor(name, subject, year, favcolor)
+            {
+                super(name, subject)
+                this.year = year
+                this.favcolor = favcolor
+            }
+            static color(obj)
+            {
+                return "My favourite colour is " + obj.favcolor + "<br>"
+            }
+            show()
+            {
+                return "My name is " + this.name + " and i teach " + this.subject + " for " + this.year + "<br>"
+            }
+        }
+
+        let myteach = new years("priya", "math", "year 9", "pink")
+        document.write(myteach.show())
+        document.write(years.color(myteach))
+    </script>
+</body>
+
+</html>
